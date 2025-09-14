@@ -1,0 +1,10 @@
+# Sample MD5 hashes for lab testing
+# These are common weak passwords for educational purposes only
+# DO NOT use these in production systems
+
+# Common weak passwords (MD5 hashes)
+5d41402abc4b2a76b9719d911017c592  # hello
+098f6bcd4621d373cade4e832627b4f6  # test
+e99a18c428cb38d5f260853678922e03  # abc123
+25d55ad283aa400af464c76d713c07ad  # password
+5e884898da28047151d0e56f8dc6292773603d0d6aabbdd62a11ef721d1542d8  # password (SHA256)

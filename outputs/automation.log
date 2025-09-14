@@ -1,0 +1,16 @@
+2025-09-14 12:54:23,844 INFO: === RainbowCrack automation started ===
+2025-09-14 12:54:23,845 INFO: Running in mode: generate_tables dry-run=True
+2025-09-14 12:54:23,920 WARNING: Missing tools: rtgen, rtsort, rcrack
+2025-09-14 12:54:23,920 WARNING: Please ensure RainbowCrack tools are installed and available on PATH
+2025-09-14 12:54:23,921 WARNING: Download from: https://project-rainbowcrack.com/
+2025-09-14 12:54:23,922 INFO: [DRY-RUN] Would run rtgen: rtgen md5 loweralpha 1 7 0 9000 9000 0 in C:\Users\user\Desktop\RainbowCrack Lab\tables\test
+2025-09-14 12:54:23,922 INFO: Tables generated at: None
+2025-09-14 12:54:23,923 INFO: === Automation finished ===
+2025-09-14 12:59:22,634 INFO: === RainbowCrack automation started ===
+2025-09-14 12:59:22,634 INFO: Running in mode: generate_tables dry-run=True
+2025-09-14 12:59:22,732 WARNING: Missing tools: rtgen, rtsort, rcrack
+2025-09-14 12:59:22,732 WARNING: Please ensure RainbowCrack tools are installed and available on PATH
+2025-09-14 12:59:22,733 WARNING: Download from: https://project-rainbowcrack.com/
+2025-09-14 12:59:22,734 INFO: [DRY-RUN] Would run rtgen: rtgen md5 loweralpha 1 7 0 9000 9000 0 in C:\Users\user\Desktop\RainbowCrack Lab\tables\test
+2025-09-14 12:59:22,734 INFO: Tables generated at: None
+2025-09-14 12:59:22,734 INFO: === Automation finished ===

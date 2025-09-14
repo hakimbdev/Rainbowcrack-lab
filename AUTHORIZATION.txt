@@ -1,0 +1,25 @@
+RainbowCrack Lab Authorization
+================================
+
+Date: 2024-01-15
+Approved by: Lab Administrator
+Scope: Educational lab testing only
+Environment: Isolated lab environment
+Purpose: Rainbow table generation and hash cracking for educational purposes
+
+This authorization permits the use of RainbowCrack automation tools within the designated lab environment for educational and research purposes only.
+
+Authorized Operations:
+- Rainbow table generation (rtgen)
+- Rainbow table sorting (rtsort) 
+- Hash cracking using rainbow tables (rcrack)
+- Evidence collection and reporting
+
+Restrictions:
+- Lab use only - NO production systems
+- All activities must be logged
+- Evidence must be properly secured
+- No unauthorized data collection
+
+Signature: Lab Administrator
+Date: 2024-01-15
